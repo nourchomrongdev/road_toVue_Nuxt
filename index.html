@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="table.css" />
+    <title>Table</title>
+  </head>
+  <body>
+    <table>
+      <thead>
+        <tr>
+          <th>Header 1</th>
+          <th>Header 2</th>
+          <th>Header 3</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Data 1</td>
+          <td>Data 2</td>
+          <td>Data 3</td>
+        </tr>
+        <tr>
+          <td>Data 4</td>
+          <td>Data 5</td>
+          <td>Data 6</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <br />
+
+    <form>
+      <label>Name:</label>
+      <input type="text" required minlength="2" maxlength="100" /><br /><br />
+      <label>Email:</label>
+      <input type="email" required minlength="2" maxlength="100" /><br /><br />
+      <label>number:</label>
+      <input type="number" required minlength="2" maxlength="100" /><br /><br />
+      <label>date:</label>
+      <input type="date" required /><br /><br />
+      <label>time:</label>
+      <input type="time" required /><br /><br />
+      <label>checkbox:</label>
+      <input type="checkbox" required /><br /><br />
+
+      <select required>
+        <option value="">Select an option</option>
+        <option value="option1">Option 1</option>
+        <option value="option2">Option 2</option>
+        <option value="option3">Option 3</option>
+        </select><br /><br />
+      <label>Gender:</label>
+
+      <input type="radio" id="male" name="gender" value="male" required />
+      <label for="male">Male</label>
+
+      <input type="radio" id="female" name="gender" value="female" />
+      <label for="female">Female</label>
+
+      <br /><br />
+    </form>
+    <video width="320" height="240" controls>
+      <source src="https://youtu.be/VUTFCovMBxs?si=fSyDgMVDMhDJJuhO"  />
+      Your browser does not support the video tag.
+    </video>
+
+    <iframe width="560" height="315" src="https://youtu.be/VUTFCovMBxs?si=fSyDgMVDMhDJJuhO" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+  </body>
+</html>

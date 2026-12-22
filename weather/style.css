@@ -1,0 +1,291 @@
+:root {
+    --var-main: #bfd0eb;
+    --var-secondary: #1e293b;
+    --var-accent: #38bdf8;
+    --var-card-bg: #f0f0f0;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+}
+
+button, input {
+    font: inherit;
+}
+
+/* Layout */
+.dashboard {
+    display: flex;
+    gap: 20px;
+    max-width: 1250px;
+    min-height: 90vh;
+    margin: auto;
+    padding: 15px;
+    background: var(--var-main);
+    border-radius: 20px;
+}
+
+.main-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.content-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 0.9fr;
+    gap: 20px;
+}
+
+.left-section {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+
+.logo {
+    display: block;
+    margin-bottom: 30px;
+    font-size: 30px;
+}
+
+.sidebar ul {
+    list-style: none;
+}
+
+.sidebar li {
+    margin-bottom: 25px;
+}
+
+.sidebar a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    color: var(--var-secondary);
+    font-size: 20px;
+    text-decoration: none;
+}
+
+.sidebar a span {
+    font-size: 10px;
+}
+
+.sidebar a:hover,
+.sidebar a.active {
+    color: white;
+}
+
+/* Search */
+.page-header {
+    margin-bottom: 20px;
+}
+
+.page-header form {
+    display: flex;
+    gap: 10px;
+}
+
+.page-header input {
+    flex: 1;
+    min-width: 0;
+    padding: 12px;
+    background: var(--var-card-bg);
+    color: var(--var-secondary);
+    border: none;
+    border-radius: 10px;
+    outline: none;
+}
+
+button {
+    padding: 10px 15px;
+    background: var(--var-main);
+    color: rgb(255, 252, 252);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* Current weather */
+.current-weather {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 145px;
+    padding: 15px;
+}
+
+.current-weather h1 {
+    font-size: 25px;
+}
+
+.current-weather p {
+    margin-top: 5px;
+    color: #94a3b8;
+    font-size: 12px;
+}
+
+.current-weather .temperature {
+    color: white;
+    font-size: 42px;
+}
+
+.main-icon {
+    font-size: 80px;
+}
+
+/* Cards */
+.card {
+    padding: 18px;
+    background: var(--var-card-bg);
+    border-radius: 15px;
+}
+
+.card h2 {
+    margin-bottom: 20px;
+    color: #000000;
+    font-size: 12px;
+    font-weight: normal;
+    text-transform: uppercase;
+}
+
+/* Hourly forecast */
+.hourly-forecast {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 10px;
+    text-align: center;
+}
+
+.forecast-item h3 {
+    margin-bottom: 15px;
+    color: #94a3b8;
+    font-size: 10px;
+    font-weight: normal;
+}
+
+.forecast-item span {
+    font-size: 23px;
+}
+
+.forecast-item p {
+    margin-top: 12px;
+}
+
+/* Air conditions */
+.card-heading {
+    display: flex;
+    justify-content: space-between;
+}
+
+.card-heading h2 {
+    margin-bottom: 15px;
+}
+
+.card-heading button {
+    margin-bottom: 15px;
+    padding: 6px 12px;
+    font-size: 10px;
+}
+
+.conditions-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.condition h3 {
+    margin-bottom: 5px;
+    color: #94a3b8;
+    font-size: 13px;
+    font-weight: normal;
+}
+
+.condition p {
+    font-size: 22px;
+}
+
+/* Weekly forecast */
+.day {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    padding: 16px 0;
+    border-bottom: 1px solid #334155;
+}
+
+.day:last-child {
+    border: none;
+}
+
+.day h3 {
+    color: #94a3b8;
+    font-size: 12px;
+    font-weight: normal;
+}
+
+.day p {
+    font-size: 11px;
+}
+
+/* Footer */
+.page-footer {
+    padding: 15px;
+    color: #64748b;
+    font-size: 11px;
+    text-align: center;
+}
+
+/* Accessibility */
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+}
+
+/* Responsive */
+@media (max-width: 850px) {
+    .content-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 550px) {
+    body {
+        padding: 8px;
+    }
+
+    .dashboard {
+        gap: 10px;
+        padding: 10px;
+    }
+
+    .sidebar {
+        width: 55px;
+        padding: 15px 5px;
+    }
+
+    .hourly-forecast {
+        grid-template-columns: repeat(3, 1fr);
+        row-gap: 20px;
+    }
+
+    .main-icon {
+        font-size: 55px;
+    }
+
+    .day {
+        flex-wrap: wrap;
+    }
+}
